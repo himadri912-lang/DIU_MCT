@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Showcase | Department of MCT — DIU</title>
+  <meta name="description" content="Explore student portfolio showcase across 3D Art, Animation, Graphic Design, UI/UX, Game Design, Photography, and Film & Video at DIU MCT.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/mct-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Student Showcase</span></nav>
+            <span class="eyebrow">Creative Portfolio Exhibition • Demonstration Works</span>
+            <h1 data-i18n="showcase_h1">Student Showcase &amp; Portfolio Gallery</h1>
+            <p class="section-lead" data-i18n="showcase_lead">Filter demonstration student works across 3D Art, Animation, Graphic Design, UI/UX, Game Design, Photography, and Film &amp; Video.</p>
+          </div>
+          <div class="page-hero-meta">
+            Click any artwork card to launch the full-screen Lightbox viewer with tools, discipline tags, and project notes.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-olive">
+      <div class="container">
+        <div class="filter-bar" data-target="showcase-grid" data-limit="0" role="tablist" aria-label="Showcase Categories">
+          <button type="button" class="filter-btn active" data-showcase-filter="all">All Categories</button>
+          <button type="button" class="filter-btn" data-showcase-filter="3D Art">3D Art</button>
+          <button type="button" class="filter-btn" data-showcase-filter="Animation">Animation</button>
+          <button type="button" class="filter-btn" data-showcase-filter="Graphic Design">Graphic Design</button>
+          <button type="button" class="filter-btn" data-showcase-filter="UI/UX">UI/UX</button>
+          <button type="button" class="filter-btn" data-showcase-filter="Game Design">Game Design</button>
+          <button type="button" class="filter-btn" data-showcase-filter="Photography">Photography</button>
+          <button type="button" class="filter-btn" data-showcase-filter="Film & Video">Film &amp; Video</button>
+        </div>
+
+        <div class="showcase-grid" id="showcase-grid"></div>
+      </div>
+    </section>
+
+    <section class="band band-sky">
+      <div class="container">
+        <div class="cta-inner" style="color:var(--text-on-light);">
+          <div>
+            <span class="eyebrow">Submit Your Portfolio</span>
+            <h2 style="font-size:clamp(1.8rem, 3.4vw, 2.7rem);">Are you an MCT student with a reel or prototype?</h2>
+          </div>
+          <a href="contact.html" class="btn btn-olive">Submit via Department Office</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

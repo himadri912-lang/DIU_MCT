@@ -1,0 +1,98 @@
+﻿[
+    {
+        "id":  1,
+        "name":  "Professor Dr. Md. Fokhray Hossain",
+        "designation":  "Dean \u0026 Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/fokhray.html",
+        "image":  "assets/images/faculty/faculty-1.png",
+        "bytes":  19157
+    },
+    {
+        "id":  2,
+        "name":  "Dr. Fernaz Narin Nur",
+        "designation":  "Associate Dean \u0026 Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/fernaz.html",
+        "image":  "assets/images/faculty/faculty-2.jpg",
+        "bytes":  7032
+    },
+    {
+        "id":  3,
+        "name":  "Mr. Md. Salah Uddin",
+        "designation":  "Assistant Professor and Head",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/salah-mct.html",
+        "image":  "assets/images/faculty/faculty-3.jpg",
+        "bytes":  4173
+    },
+    {
+        "id":  4,
+        "name":  "Prof. Dr. Md Kabirul Islam",
+        "designation":  "Professor \u0026 Dean",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/kislam.html",
+        "image":  "assets/images/faculty/faculty-4.jpg",
+        "bytes":  12308
+    },
+    {
+        "id":  5,
+        "name":  "Dr. Shaikh Muhammad Allayear",
+        "designation":  "Professor \u0026 Proctor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/Allayear.html",
+        "image":  "assets/images/faculty/faculty-5.jpg",
+        "bytes":  3423
+    },
+    {
+        "id":  6,
+        "name":  "Mr. Arif Ahmed",
+        "designation":  "Professor of Practice",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/aahmed.html",
+        "image":  "assets/images/faculty/faculty-6.jpg",
+        "bytes":  3663
+    },
+    {
+        "id":  7,
+        "name":  "Dr. Md.Samaun Hasan",
+        "designation":  "Assistant Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/samaun.html",
+        "image":  "assets/images/faculty/faculty-7.jpg",
+        "bytes":  3767
+    },
+    {
+        "id":  8,
+        "name":  "Mr. Mizanur Rahman",
+        "designation":  "Assistant Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/mizanur-mct.html",
+        "image":  "assets/images/faculty/faculty-8.png",
+        "bytes":  21839
+    },
+    {
+        "id":  9,
+        "name":  "Mr. Kazi Jahid Hasan",
+        "designation":  "Assistant Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/jahidmct.html",
+        "image":  "assets/images/faculty/faculty-9.jpg",
+        "bytes":  6644
+    },
+    {
+        "id":  10,
+        "name":  "Mr. Apurba Ghosh",
+        "designation":  "Assistant Professor",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/apurbamct.html",
+        "image":  "assets/images/faculty/faculty-10.jpg",
+        "bytes":  5907
+    },
+    {
+        "id":  11,
+        "name":  "Mr. Mirza Mohtashim Alam",
+        "designation":  "Lecturer",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/mohtashim.html",
+        "image":  "assets/images/faculty/faculty-11.jpg",
+        "bytes":  8086
+    },
+    {
+        "id":  12,
+        "name":  "Mr. S M Monowar Kayser",
+        "designation":  "Lecturer",
+        "profile":  "https://faculty.daffodilvarsity.edu.bd/profile/mct/monowar.html",
+        "image":  "assets/images/faculty/faculty-12.jpg",
+        "bytes":  2951
+    }
+]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Daffodil International University MCT Emblem">
+  <!-- DIU Shield Base (Official DIU Blue) -->
+  <path d="M12 8H52L50 38C49 47 40 53 32 56C24 53 15 47 14 38L12 8Z" fill="#0072BC" stroke="#E0F2FE" stroke-width="1.8"/>
+  <!-- Inner orbital arcs inspired by DIU globe -->
+  <ellipse cx="32" cy="24" rx="13" ry="6" transform="rotate(-22 32 24)" stroke="#80C4E9" stroke-width="1.4" opacity="0.85"/>
+  <ellipse cx="32" cy="24" rx="13" ry="6" transform="rotate(22 32 24)" stroke="#80C4E9" stroke-width="1.4" opacity="0.85"/>
+  <!-- MCT Monogram inside shield -->
+  <text x="32" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="13.5" letter-spacing="1.2">MCT</text>
+  <!-- Open book / creative spark accent -->
+  <path d="M25 25C28 23.2 31 23.5 32 25C33 23.5 36 23.2 39 25V29C36 27.5 33 27.8 32 29.2C31 27.8 28 27.5 25 29V25Z" fill="#FFFFFF"/>
+  <!-- Official DIU Green Ribbon Wrap -->
+  <path d="M8 38C10 49 20 56 32 60C44 56 54 49 56 38L51 39C49.5 47 41.5 52.5 32 55.5C22.5 52.5 14.5 47 13 39L8 38Z" fill="#00A651"/>
+  <!-- Signature Bangladesh Red Dot at Ribbon Center -->
+  <circle cx="32" cy="57.2" r="2.6" fill="#E61E2A"/>
+</svg>

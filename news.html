@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News &amp; Updates | Department of MCT — DIU</title>
+  <meta name="description" content="Editorial news, showcase features, and department updates from the Department of Multimedia and Creative Technology at DIU.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/mct-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>News &amp; Updates</span></nav>
+            <span class="eyebrow">Editorial Dispatch • Sample Demonstration Articles</span>
+            <h1 data-i18n="news_h1">News &amp; Department Updates</h1>
+            <p class="section-lead" data-i18n="news_lead">Stories, seminar recaps, and showcase features from the DIU MCT creative community.</p>
+          </div>
+          <div class="page-hero-meta">
+            <a href="https://www.daffodilvarsity.edu.bd/department/mct" target="_blank" rel="noopener" class="btn btn-sky btn-sm">Official DIU News Portal ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-sky">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-bar" style="margin-bottom:0;">
+            <button type="button" class="filter-btn active" data-news-filter="all">All Stories</button>
+            <button type="button" class="filter-btn" data-news-filter="Exhibition">Exhibition</button>
+            <button type="button" class="filter-btn" data-news-filter="Industry Seminar">Industry Seminar</button>
+            <button type="button" class="filter-btn" data-news-filter="Film & Media">Film &amp; Media</button>
+            <button type="button" class="filter-btn" data-news-filter="Innovation">Innovation</button>
+          </div>
+
+          <div class="toolbar-search">
+            <i class="fa-solid fa-magnifying-glass" style="color:var(--text-accent-dark);"></i>
+            <input type="search" id="news-search" placeholder="Search articles..." aria-label="Search news articles">
+          </div>
+        </div>
+
+        <div class="cards-2" id="news-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

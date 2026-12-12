@@ -1,0 +1,156 @@
+/* ==========================================================================
+   DIU MCT — Responsive Breakpoints
+   Tested for 1440px, 1024px, 768px, 425px, and 375px — Zero overflow
+   ========================================================================== */
+
+@media (max-width: 1320px) {
+  .nav-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 1220px) {
+  .nav-links {
+    display: none;
+  }
+  .hamburger {
+    display: inline-flex;
+  }
+  .disciplines-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faculty-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-layout,
+  .split-grid,
+  .split-grid.reverse,
+  .lab-feature,
+  .contact-grid,
+  .page-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-feature:nth-child(even) .lab-feature-media {
+    order: 0;
+  }
+
+  .labs-grid,
+  .cards-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .program-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .program-stat:nth-child(2) {
+    border-right: none;
+  }
+
+  .program-stat:nth-child(1),
+  .program-stat:nth-child(2) {
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .showcase-item,
+  .showcase-item.featured,
+  .showcase-item.wide {
+    grid-column: span 6;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 68px;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .hero-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-sub-grid,
+  .pill-list,
+  .labs-grid,
+  .cards-3,
+  .cards-2,
+  .faculty-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-item,
+  .showcase-item.featured,
+  .showcase-item.wide {
+    grid-column: span 12;
+  }
+
+  .showcase-item.featured .showcase-img-wrap {
+    aspect-ratio: 16 / 10;
+  }
+
+  .notice-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .disciplines-grid,
+  .program-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .program-stat {
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .program-stat:last-child {
+    border-bottom: none;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .toolbar-search {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .chatbot-fab {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.72rem 1rem;
+    font-size: 0.84rem;
+  }
+
+  .chatbot-window {
+    right: 1rem;
+    bottom: 4.8rem;
+  }
+}

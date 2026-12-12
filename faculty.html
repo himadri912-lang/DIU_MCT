@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Members | Department of MCT — DIU</title>
+  <meta name="description" content="Official faculty directory of the Department of Multimedia and Creative Technology (MCT) at Daffodil International University.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/mct-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Faculty</span></nav>
+            <span class="eyebrow">Authentic DIU Faculty Directory</span>
+            <h1 data-i18n="faculty_h1">Faculty Members &amp; Leadership</h1>
+            <p class="section-lead" data-i18n="faculty_lead">Meet the professors, researchers, and studio practitioners guiding the Department of Multimedia and Creative Technology at DIU.</p>
+          </div>
+          <div class="page-hero-meta">
+            <a href="https://faculty.daffodilvarsity.edu.bd/teachers/mct.html" target="_blank" rel="noopener" class="btn btn-sky btn-sm">Full Official DIU Faculty Portal ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-olive">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-bar" style="margin-bottom:0;">
+            <button type="button" class="filter-btn active" data-faculty-filter="all">All Faculty</button>
+            <button type="button" class="filter-btn" data-faculty-filter="head">Head &amp; Deans</button>
+            <button type="button" class="filter-btn" data-faculty-filter="professor">Professors</button>
+            <button type="button" class="filter-btn" data-faculty-filter="assistant">Assistant Professors</button>
+            <button type="button" class="filter-btn" data-faculty-filter="lecturer">Lecturers</button>
+          </div>
+
+          <div class="toolbar-search">
+            <i class="fa-solid fa-magnifying-glass" style="color:var(--sky-blue);"></i>
+            <input type="search" id="faculty-search" placeholder="Search faculty by name or expertise..." aria-label="Search faculty">
+          </div>
+        </div>
+
+        <div class="faculty-grid" id="faculty-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
